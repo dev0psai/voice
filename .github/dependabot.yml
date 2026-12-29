@@ -1,0 +1,8 @@
+# Dependabot: security alerts are on for this repo; this file adds weekly version updates for the
+# GitHub Actions used here (none yet) and keeps the setup in line with ta's.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
