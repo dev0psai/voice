@@ -1,0 +1,13 @@
+{
+  "name": "@dev0psai/voice",
+  "version": "0.1.0",
+  "description": "Push-to-talk dictation for coding agents (pi and ta): record from the mic, transcribe locally with whisper.cpp, no cloud API",
+  "keywords": ["pi-package", "ta", "dictation", "whisper", "voice"],
+  "license": "MIT",
+  "author": "Tim Bikbaev",
+  "homepage": "https://github.com/dev0psai/voice",
+  "repository": { "type": "git", "url": "git+https://github.com/dev0psai/voice.git" },
+  "type": "module",
+  "files": ["extensions", "bin", "README.md", "LICENSE"],
+  "pi": { "extensions": ["./extensions/voice-input.ts"] }
+}
